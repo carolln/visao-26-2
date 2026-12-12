@@ -17,9 +17,13 @@ uv sync
 uv run count-cars                  # the sample video
 uv run count-cars my_video.mp4     # a video of your choice
 uv run count-cars --webcam         # the camera
+uv run count-cars my_video.mp4 --no-window   # count only, no window
 ```
 
 Press `q` in the window to stop. The program prints the total at the end.
+
+With `--no-window` there is no video window and no drawing. The program only
+reads the video and prints the total. Use Ctrl+C to stop it early.
 
 ## The line
 
